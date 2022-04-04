@@ -1,17 +1,17 @@
-Good Screams, a clone of Goodreads, is a website that allows users to explore different movies throughout the overarching horror movie genre.
+Exotals, a clone of Airbnb, is a website that allows users to books exotic cars and rent their cars out.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can log in with a demo to test the site.
-* Certain features cannot be used without logging in (posting reviews, adding movies to a list, watch status)
-* Logged in users can be directed to their profile page that displays their watchlist, watch history, and reviews posted.
-*Logged out users are directed to the home page displaying various movies
+* Certain features cannot be used without logging in (posting reviews, adding cars to MyCars)
+* Logged in users can be access all parts of the site
+*Logged out users have access to most of the site besides making a review or adding a car to rent
 
 ## 2. Hosting on Heroku
 
-## 3. Movie Library 
-* All users can see the full movie library
-* All users can click on individual movies to see an expanded description of the movie
+## 3. Car Catalog 
+* All users can see the full car catalog
+* All users can click on individual cars to see an expanded description of the car
 
 ## 4. Personal Movie List
 * Logged in users are able to add a specific movie to their own movie list
@@ -21,12 +21,12 @@ Good Screams, a clone of Goodreads, is a website that allows users to explore di
 
 ## 5. Reviews
 * All users can click on a movie and read the reviews
-* Logged in users can submit a review onto a specific movie
-* Logged in users can edit their own review on a specific movie
+* Logged in users can submit a review onto a specific car
+* Logged in users can edit their own review on a specific car
 
 ## 6. Search feature 
-* All users can search for movies in the search bar
-* All users can search for genres in the search bar
+* All users can search for car in the search bar
+* All users can search for cities in the search bar
 
 ## 7. Production README
 * Explanation of what the app is and does
@@ -34,8 +34,8 @@ Good Screams, a clone of Goodreads, is a website that allows users to explore di
 * Technologies used
 * Link to website(hosted on Heroku)
 * Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code :)
+* Discussion of two features that show off technical abilities
+* Discussion of both challenges faced and the way the it was solved 
+* Code snippets to highlight the best code 
 
 ## Bonus Features
