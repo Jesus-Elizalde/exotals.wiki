@@ -20,7 +20,7 @@ Exotals, a clone of Airbnb, is a website that allows users to books exotic cars 
 > * Logged in users can mark movies as "watched" and "will watch"
 
 ## 5. Reviews
-* All users can click on a movie and read the reviews
+* All users can click on a car and read the reviews
 * Logged in users can submit a review onto a specific car
 * Logged in users can edit their own review on a specific car
 
