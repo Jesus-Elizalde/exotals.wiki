@@ -1,11 +1,10 @@
 
 # User-facing routes
 
-## /login
-### Log in page
-This page displays a log in form
+## /welcome
+### Welcome page
+This page displays a Welcome page
 * GET /login
-* POST /login
 
 ## /signup
 ### Sign up page
